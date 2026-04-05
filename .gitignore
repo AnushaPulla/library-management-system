@@ -1,0 +1,11 @@
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/release-web/
+backend/target/
+backend/data/
+backend/library-management.zip
+backend/.codex
+frontend/.codex
+.DS_Store
+Thumbs.db

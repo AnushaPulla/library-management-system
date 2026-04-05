@@ -1,0 +1,95 @@
+/* Borrowed Books Page Styles */
+.borrowed-container {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.borrowed-container h2 {
+  color: #333;
+  font-weight: bold;
+}
+
+.borrowed-container h4 {
+  color: #333;
+  font-weight: bold;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 0.5rem;
+}
+
+/* Table Styles */
+.borrowed-container .table {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  margin-bottom: 0;
+}
+
+.borrowed-container .table thead {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.borrowed-container .table th {
+  font-weight: 600;
+  color: #333;
+  border: none;
+  padding: 1rem;
+}
+
+.borrowed-container .table td {
+  border: none;
+  padding: 1rem;
+  vertical-align: middle;
+}
+
+.borrowed-container .table tbody tr {
+  border-bottom: 1px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.borrowed-container .table tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+.borrowed-container .table tbody tr:last-child {
+  border-bottom: none;
+}
+
+/* Badge Styles */
+.borrowed-container .badge {
+  padding: 0.5rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Button Styles */
+.borrowed-container .btn {
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.borrowed-container .btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+}
+
+.borrowed-container .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Modal */
+.return-details {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-top: 1rem;
+}
+
+.return-details p {
+  margin: 0;
+  color: #555;
+}
